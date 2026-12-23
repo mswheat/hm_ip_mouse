@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "C:/Users/WheatBerry/.ohos/config/default_RemoteMouse_PAXZrEpgCpvYXGhsa-m1ZRrMxZPYvOtfLcghQCOelaU=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BD8688259500DE3B0D82EF654FD9ABCF57F840E46E1EA599415E36D0A5A6035605A6A5526EEEEB3",
+          "profile": "C:/Users/WheatBerry/.ohos/config/default_RemoteMouse_PAXZrEpgCpvYXGhsa-m1ZRrMxZPYvOtfLcghQCOelaU=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/WheatBerry/.ohos/config/default_RemoteMouse_PAXZrEpgCpvYXGhsa-m1ZRrMxZPYvOtfLcghQCOelaU=.p12",
+          "storePassword": "0000001B7FA7B1F2E395FF74B81B225BBC0F4234EB418EA8D7F413B4A4F7F1E97D00EFD76F53297D4B30A5"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compatibleSdkVersion": "26.0.0",
+        "targetSdkVersion": "26.0.0",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

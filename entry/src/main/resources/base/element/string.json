@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "远程触控板主模块"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "远程触控板"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "远程触控板"
+    }
+  ]
+}
